@@ -1,36 +1,63 @@
 # Diego Vivas Paredes
 
-Estudié Desarrollo de Aplicaciones Multiplataforma (DAM). Mi proyecto personal más grande es **Kickle**, una colección de minijuegos de fútbol que publiqué en la web y en Android y que sigo desarrollando.
+Estudié Desarrollo de Aplicaciones Multiplataforma (DAM) y actualmente estoy cursando una especialización en Inteligencia Artificial y Big Data.
 
-## Kickle
+Una de las cosas que más disfruto de la programación es poder llevar a cabo ideas que se me ocurren en mi día a día. Muchos de mis proyectos personales nacen de alguna afición o simplemente de la curiosidad por saber si sería capaz de desarrollar algo por mi cuenta.
+
+## Proyectos personales
+
+### Kickle
 
 <a href="https://kickle.es"><img src="assets/kickle.png" alt="Kickle" width="96"></a>
 
 [Jugar en la web](https://kickle.es) · [Descargar en Google Play](https://play.google.com/store/apps/details?id=es.kickle.app)
 
-El fútbol me gusta desde pequeño, y Kickle fue mi forma de unir esa afición con la programación. Hay retos diarios para adivinar futbolistas, completar alineaciones o decidir cuál de dos jugadores tiene mayor valor de mercado.
+El fútbol me gusta desde pequeño y Kickle fue mi forma de unir dos de mis aficiones, el fútbol y la programación.
 
-Desarrollé la web con **Next.js y TypeScript** y la aplicación Android con **React Native y Expo**. Ambas comparten parte de la lógica de los juegos y el código que utilizan para acceder a la API. Llevar Kickle hasta Google Play también me enseñó a preparar versiones de prueba y a corregir fallos a partir de lo que me contaban las personas que jugaban.
+Es una colección de minijuegos de fútbol en los que puedes adivinar futbolistas, completar alineaciones o decidir cuál de dos jugadores tiene mayor valor de mercado, entre otros retos diarios.
 
-DAM me dio la base para empezar y la **IA** me ha ayudado a llevar mis proyectos más lejos. La utilizo para investigar cuando me atasco, probar soluciones y revisar código. Algo que hago a menudo es preguntar por qué una solución funciona de una determinada manera. Así entiendo mejor lo que incorporo y me resulta más fácil volver sobre ello cuando quiero cambiar algo.
+Desarrollé la versión web con **Next.js y TypeScript**, y la aplicación para Android con **React Native y Expo**. Ambas comparten parte de la lógica de los juegos y el acceso a la API.
 
-## Proyectos de DAM
+Es uno de los proyectos a los que más tiempo he dedicado y con el que he aprendido a gestionar muchas de las cosas que hay detrás de una aplicación una vez publicada, desde el mantenimiento del servidor hasta la corrección de errores que me comunican los propios usuarios.
 
-- **Rutex Go** — Desarrollé este trabajo de fin de ciclo de DAM junto con dos compañeros. El proyecto recibió una calificación de **10/10**.
-- **Informe Talleres** — Durante las prácticas desarrollamos una aplicación para gestionar talleres formativos y generar informes con datos de Teams y HRider. Utilizamos **Java 21 y Spring Boot** en el backend.
+### Ondaril
 
-## Juegos en desarrollo
+<a href="https://play.google.com/store/apps/details?id=com.trumalto.ondaril"><img src="assets/ondaril.png" alt="Ondaril" width="96"></a>
 
-También estoy trabajando en tres juegos con **Unity y C#**.
+[Descargar en Google Play](https://play.google.com/store/apps/details?id=com.trumalto.ondaril)
 
-| Juego | En qué consiste | Cómo está construido |
-|---|---|---|
-| **Brizna** | Un juego de gestión rural para Android en el que cultivas, transformas productos y amplías tu granja. | Cada actividad tiene su propio componente. El progreso y el guardado local se gestionan por separado. |
-| **Ondaril** | Un juego de puzles para Android en el que resuelves encargos en distintas bahías. | Las reglas de los puzles, las recompensas y la economía del puerto están separadas de la gestión de la partida. |
-| **Runacendra** | Un juego de acción en el que mueves al personaje y combates con disparo automático a lo largo de una campaña. | El combate, el progreso de campaña y el relato tienen lógica propia, con pruebas para el guardado y las transiciones narrativas. |
+Otro de los ámbitos que me interesa es el desarrollo de videojuegos. Con Ondaril he podido seguir aprendiendo a trabajar con **Unity y C#**.
 
-## Qué estoy aprendiendo ahora
+Es un juego de puzles para Android ambientado en un entorno portuario, en el que tienes que resolver diferentes encargos a medida que avanzas por distintas bahías.
 
-Actualmente curso la **especialización en Big Data e Inteligencia Artificial**. Estoy aprendiendo a trabajar con bases de datos y a analizar datos con **Python y pandas**. También estoy dando mis primeros pasos en reconocimiento óptico de caracteres (OCR) y biometría. Más adelante aprenderé a trabajar con cuadernos Jupyter.
+Durante su desarrollo he trabajado en las mecánicas del juego, el sistema de progresión, el guardado de partidas y su posterior publicación en Google Play.
 
-Como proyecto de clase, estoy preparando junto con otros tres compañeros un **plan de digitalización para una cooperativa agrícola**.
+---
+
+## Proyectos académicos y prácticas
+
+### Rutex Go
+
+Fue mi trabajo de fin de ciclo de DAM. Lo desarrollé junto con dos compañeros y obtuvimos una calificación de **10 sobre 10**.
+
+### Informe Talleres
+
+Durante mis prácticas de DAM participé en el desarrollo de una aplicación para gestionar talleres formativos y generar informes a partir de datos procedentes de Microsoft Teams y HRider. Para el backend utilizamos **Java 21 y Spring Boot**.
+
+---
+
+## En qué estoy trabajando actualmente
+
+Después de terminar DAM decidí continuar mi formación con la especialización en **Inteligencia Artificial y Big Data**.
+
+Estoy profundizando en Python y aprendiendo a trabajar con datos mediante herramientas como NumPy y pandas. También estoy dando mis primeros pasos en el aprendizaje automático, el reconocimiento óptico de caracteres (OCR) y la biometría.
+
+Compagino estos estudios con el desarrollo y mantenimiento de mis proyectos personales.
+
+## Cómo aprendo
+
+Muchas veces empiezo un proyecto sin conocer todas las herramientas que voy a necesitar para terminarlo. Es precisamente durante ese proceso cuando más aprendo.
+
+La inteligencia artificial también forma parte de mi día a día. La utilizo para investigar cuando me atasco, revisar código, conocer otras formas de resolver un problema y profundizar en conceptos que todavía no domino.
+
+Algo que suelo hacer es preguntar por qué una solución funciona de una determinada manera. Me resulta mucho más fácil trabajar sobre algo cuando entiendo cómo funciona y qué puedo cambiar si en algún momento necesito hacerlo.
